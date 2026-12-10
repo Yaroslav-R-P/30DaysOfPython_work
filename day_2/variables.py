@@ -85,3 +85,6 @@ first_name = input('Введите имя: ')
 last_name = input('Введите фамилию: ')
 country = input('Введите страну проживания: ')
 age = int(input('Введите Ваш возраст: '))
+
+#7
+#help('keywords')
