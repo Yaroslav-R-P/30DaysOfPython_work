@@ -81,3 +81,9 @@ circum_of_circle = 2 * 3.14 * radius
 radius = float(input('Радиус круга:'))
 area_of_circle = 3.14 * radius ** 2
 print(str(area_of_circle))
+
+#6
+first_name = input('Введите имя: ')
+last_name = input('Введите фамилию: ')
+country = input('Введите страну проживания: ')
+age = input('Введите Ваш возраст: ')
