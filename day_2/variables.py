@@ -8,7 +8,8 @@ first_name = 'Иван'
 #4
 last_name = 'Петров'
 #5
-full_name = first_name,last_name
+full_name = first_name + ' ' + last_name
+full_name = f'{first_name} {last_name}' 
 #6
 country = 'Russia'
 #7
@@ -20,11 +21,11 @@ year = 2026
 #10
 is_married = True
 #11
-is_true = 1
+is_true = False
 #12
 is_light_on = True
 #13
-a,b, = 10,True
+a,b = 10, True
 
 #===================================================================================================
 
@@ -42,16 +43,13 @@ print('Тип переменной is_married = ', type(is_married))
 print('Тип переменной is_true = ', type(is_true))
 print('Тип переменной is_light_on = ', type(is_light_on))
 print('Тип переменной a = ', type(a))
-print('Тип переменной a = ', type(b))
+print('Тип переменной b = ', type(b))
 
 #2
 print(len(first_name)) 
 
 #3
-first_name_length = len(first_name)
-last_name_length = len(last_name)
-kjhskdfj = (first_name_length,last_name_length)
-print(min(len(first_name),len(last_name)))
+print(len(first_name) == len(last_name))
 
 #4
 num_one = 5
@@ -59,7 +57,7 @@ num_two = 4
 #4.i
 total = num_one + num_two
 #4.ii
-diff = num_two - num_one
+diff = num_one - num_two
 #4.iii
 product = num_two * num_one
 #4.iv
@@ -80,10 +78,10 @@ circum_of_circle = 2 * 3.14 * radius
 #5.iii
 radius = float(input('Радиус круга:'))
 area_of_circle = 3.14 * radius ** 2
-print(str(area_of_circle))
+print(area_of_circle)
 
 #6
 first_name = input('Введите имя: ')
 last_name = input('Введите фамилию: ')
 country = input('Введите страну проживания: ')
-age = input('Введите Ваш возраст: ')
+age = int(input('Введите Ваш возраст: '))
